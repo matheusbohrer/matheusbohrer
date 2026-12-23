@@ -1,37 +1,24 @@
-# Hi, I'm Matheus Bohrer
+# Matheus Bohrer
 
-I'm a computer science student at the University of Kentucky, from Brazil. I direct AI coding agents on a live multiplayer game, and I have led a student team building a railway web app with ESP32 boards.
-
-**I'm looking for a summer 2027 internship in software engineering or AI.**
+I am a first-year computer science student at the University of Kentucky, from Brazil (expected graduation: May 2030). **I am looking for a summer 2027 internship in software engineering or AI.**
 
 [Website](https://matheusbohrer.github.io) · [LinkedIn](https://www.linkedin.com/in/matheusbohrer)
 
-## Projects
+## The Watchman
 
-### [The Watchman](https://www.roblox.com/games/138287666250284)
-A multiplayer horror game on Roblox, released with a team of three. Up to 10 players repair generators and escape a museum while player-controlled monsters hunt them.
+<a href="https://www.roblox.com/games/138287666250284"><img src="assets/watchman.jpg" align="right" width="42%" alt="Cover art of The Watchman: a player hides behind a crate while a long-necked museum guard stands in the doorway"></a>
 
-- AI coding agents (Claude Code) write the Luau under written project rules. I set the design direction and control every release.
-- I added critic agents that review each map area and send problems back until they are fixed.
-- Pull requests merge only after format, lint, unit test and build checks pass in GitHub Actions. The team has merged more than 700.
+A multiplayer horror game, [live on Roblox](https://www.roblox.com/games/138287666250284), by a team of three. Up to 10 players: most repair generators and escape a museum, one or two hunt them.
 
-`Roblox` `Luau` `Rojo` `GitHub Actions` `Claude Code` · The code is in a private repository.
+AI coding agents (Claude Code) write the code. I direct them:
 
-### [FerroviaX](https://github.com/matheusbohrer/FerroviaX-Project)
-A railway management web app by a student team in Brazil. I was lead developer and made 74 of the 134 commits, including the admin panel, the alert, rating and support tables, and the map page.
+- **I play the builds and decide what changes.** The automatic checks missed a wall that players could walk through while it opened. I caught it by playing.
+- **I added critic agents** that walk the map in the running game and report bugs.
+- **I decide every release.** Changes merge after format, lint, unit tests and the build pass.
 
-`PHP` `MySQL` `JavaScript` `Leaflet` `Bootstrap`
+## Projects I coded
 
-### [FerroviaX IoT](https://github.com/matheusbohrer/FerroviaX-IoT)
-ESP32 firmware for three stations and a train that exchange messages over MQTT. I programmed two of the four boards.
+- **[FerroviaX](https://github.com/matheusbohrer/FerroviaX-Project):** a railway management web app in PHP, MySQL and JavaScript, by a student team in Brazil. I was lead developer (74 of 134 commits in 2025) and built the admin panel and the map with address search.
+- **[FerroviaX IoT](https://github.com/matheusbohrer/FerroviaX-IoT):** C++ firmware for four ESP32 boards connected over MQTT. I programmed two of them.
 
-`C++` `ESP32` `Arduino` `MQTT`
-
-## Skills
-
-| | |
-| --- | --- |
-| **Languages** | PHP, JavaScript, SQL, C, C++ (ESP32 and Arduino), HTML/CSS, MATLAB, Python (basic, practicing) |
-| **Tools** | Git, GitHub, MySQL, Leaflet, Bootstrap, MQTT, Arduino IDE, Roblox Studio, Claude Code |
-| **Studying next** | CS 215 (program design, abstraction and problem solving), Calculus II and Physics I in spring 2027 |
-| **Spoken** | Portuguese (native), English (fluent) |
+**Languages:** PHP, JavaScript, SQL, C, C++, HTML/CSS, MATLAB. Practicing Python.
