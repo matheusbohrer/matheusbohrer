@@ -6,8 +6,8 @@ I am a first-year computer science student at the University of Kentucky, from B
 
 ## Projects
 
-**[The Watchman](https://www.roblox.com/games/138287666250284)** · Luau, Claude Code, GitHub Actions<br>
-A multiplayer game, live on Roblox, made by a team of three. I set the design direction, direct the AI coding agents that write the code, and decide every release. I also added agents that review the map in the running game and report bugs.
+**[Turn to Stone (The Watchman)](https://www.roblox.com/games/138287666250284)** · Luau, Claude Code, GitHub Actions<br>
+A multiplayer horror game for up to 12 players, live on Roblox, made by a team of three. I set the design direction, direct the AI coding agents that write the code, and decide every release. I also added agents that review the map in the running game and report bugs.
 
 **[FerroviaX](https://github.com/matheusbohrer/FerroviaX-Project)** · PHP, MySQL, JavaScript<br>
 A railway management web app by a student team in Brazil. I was lead developer, with 74 of 134 commits in 2025, and built the admin panel and the map with address search.
